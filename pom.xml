@@ -17,7 +17,7 @@
 	<properties>
         <ch-boms.version>0.1.42</ch-boms.version>
         <spring-boot-dependencies.version>4.1.2</spring-boot-dependencies.version>
-        <common-web-java.version>6.0.1</common-web-java.version>
+        <common-web-java.version>6.0.3</common-web-java.version>
 		<private-api-sdk-java.version>7.2.53</private-api-sdk-java.version>
 	</properties>
 
