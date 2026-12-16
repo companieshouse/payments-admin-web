@@ -15,7 +15,6 @@ import java.util.Locale;
 public class GlobalController {
 
     private final LocaleResolver localeResolver;
-    private static final String HEALTHCHECK_PATH = "/admin/payments/healthcheck";
 
     /**
      * Creates the global model attribute provider.
@@ -46,9 +45,6 @@ public class GlobalController {
      */
     @ModelAttribute("locale")
     String getLocale(HttpServletRequest request) {
-        if (HEALTHCHECK_PATH.equals(request.getRequestURI())) {
-            return Locale.ENGLISH.getLanguage();
-        }
         return localeResolver.resolveLocale(request).toString();
     }
 

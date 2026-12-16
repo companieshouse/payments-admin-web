@@ -68,13 +68,4 @@ class GlobalControllerTest {
     void shouldReturnCurrentRequest() {
         assertSame(request, controller.getRequest(request));
     }
-
-    @Test
-    @DisplayName("Does not resolve the locale for the healthcheck endpoint")
-    void shouldNotResolveLocaleForHealthcheck() {
-        when(request.getRequestURI()).thenReturn("/admin/payments/healthcheck");
-
-        assertEquals("en", controller.getLocale(request));
-        verifyNoInteractions(localeResolver);
-    }
 }

@@ -15,7 +15,6 @@ import java.util.Locale;
 
 @Configuration
 public class MessageConfig implements WebMvcConfigurer {
-    private static final String HEALTHCHECK_PATH = "/admin/payments/healthcheck";
 
     @Bean
     public MessageSource messageSource() {
@@ -65,6 +64,6 @@ public class MessageConfig implements WebMvcConfigurer {
     @Override
     public void addInterceptors(InterceptorRegistry registry) {
         registry.addInterceptor(localeChangeInterceptor())
-                .excludePathPatterns(HEALTHCHECK_PATH);
+                .excludePathPatterns("/admin/payments/healthcheck");
     }
 }
